@@ -15,21 +15,21 @@ I bridge the gap between software engineering and data science by designing scal
 
 ## 🚀 Selected Projects
 
-### 📈 [Crop Disease in Uganda](https://kurves-github-io.vercel.app/) 
+### 🍂 [Crop Disease in Uganda](https://kurves-github-io.vercel.app/) 
 #### **(Cassava Leaf Image Classification)**
 Convolutional neural network to classify images into five categories. Improve the performance of a computer vision model by using pre-trained models and by optimizing training with techniques like Callbacks.
 
 
 **Tech  Stack:** CNN, Scikit-lern, Pandas
 
-### 📈 [Traffic Monitoring in Nairobi](https://kurves-github-io.vercel.app/) 
+### 🚥 [Traffic Monitoring in Nairobi](https://kurves-github-io.vercel.app/) 
 #### **(Object Detection )**
 Using traffic video feed data from Nairobi to take each frame of video and detect and label objects such as cars and people in real-time. Using a pre-trained model but extend an existing model to detect custom objects to analyze traffic feed data.
 
 
 **Tech  Stack:** YOLO, Python, OpenCV, Pandas, SHAP
 
-### 📈 [Celebrity Sightings](https://kurves-github-io.vercel.app/) 
+### 🧔 [Celebrity Sightings](https://kurves-github-io.vercel.app/) 
 #### **(Face detection using MTCNN)**
 Face detection and recognition from video data. Using pre-trained MTCNN and Inception-ResNet models to create face embeddings for the subjects, enabling face detection in new images. Using a Flask app, allowing users to upload an image and perform face recognition.
 
@@ -41,7 +41,7 @@ An end-to-end machine learning project focused on predicting customer churn and 
 
 **Tech  Stack:** Python, Scikit-lern, Pandas, SHAP
 
-### 📈 [End to End Ecommerce Analytics Project](https://github.com/kurves/E-CommerceProject) 
+### ⬛ [End to End Ecommerce Analytics Project](https://github.com/kurves/E-CommerceProject) 
 #### **(Business Health, Customer Retention, Funnel and Conversion Analysis, Risk Analysis)**
 This project implements a complete end-to-end analytics workflow, covering data modeling, ETL, KPI development, and visualization. The project evaluates the performance of a toy e-commerce company to assess overall business health. The analysis answers key business questions such as: How is the company performing over time? Are customers returning, or is churn increasing?
 
